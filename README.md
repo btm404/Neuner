@@ -2,7 +2,7 @@
 
 Der in Japan berühmt gewordene Zahlenrätsel-Klassiker im Gewand einer alten Tageszeitung – als einzelnes HTML-Dokument, ohne Server, ohne Tracking, ohne externe Abhängigkeiten.
 
-**Live:** https://btm404.github.io/Neuner/
+**Live:** https://www.btm404.de/Neuner/
 
 ---
 
@@ -22,7 +22,7 @@ Der in Japan berühmt gewordene Zahlenrätsel-Klassiker im Gewand einer alten Ta
 
 ## Bedienung
 
-Feld antippen, dann Ziffer wählen; dieselbe Ziffer noch einmal oder der Radierer löscht. „Bleistift“ schaltet auf Notizen um.
+Feld antippen, dann Ziffer wählen; dieselbe Ziffer noch einmal oder der Radierer löscht. Steht eine Ziffer schon neunmal, ist sie mit dem Kuli gesperrt, bis eine davon gelöscht ist; Notizen mit dem Bleistift bleiben möglich. „Bleistift“ schaltet auf Notizen um.
 Tastatur: Pfeiltasten wählen ein Feld, 1–9 schreiben, Entf oder Rücktaste löschen, N oder Enter wechseln zwischen Kuli und Bleistift, Strg+Z macht rückgängig.
 „Teilen“ erzeugt einen Link mit dem Rätsel hinter „#“ – nie mit Ihren Eingaben oder der Lösung. Dieser Teil wird nicht an einen Server übertragen.
 Das Spiel läuft ausschließlich im Browser; es wird nichts gespeichert und nichts übertragen. Lädt die Seite neu, ist der Fortschritt weg.
@@ -59,5 +59,6 @@ Siehe [OFL.txt](OFL.txt).
 
 ---
 
-© 2026 tangomike. Alle Rechte vorbehalten. Siehe [LICENSE](LICENSE).
-[Übersicht & Datenschutz](https://btm404.github.io/)
+© 2026 tangomike. Alle Rechte vorbehalten – auch an Logo, Favicon, Grafiken, Texten und Gestaltung sowie an den Zeichen „btm404“ und „tangomike“; jede Verwendung, auch auszugsweise oder zum Training von Software, nur mit schriftlicher Genehmigung. Siehe [LICENSE](LICENSE).
+Kontakt, Lob und Tadel: operator@btm404.de
+[Übersicht & Datenschutz](https://www.btm404.de/)
