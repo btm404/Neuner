@@ -17,6 +17,7 @@ Der in Japan berühmt gewordene Zahlenrätsel-Klassiker im Gewand einer alten Ta
 | **Auflösung** | erst nach Rückfrage, klein und auf dem Kopf – wie in der Zeitung |
 | **Teilen** | Link mit dem Rätsel, damit andere dasselbe lösen können |
 | **Darstellung** | Tageszeitung auf Recyclingpapier, nachts dunkles Papier; folgt der Geräteeinstellung, im Zahnrad umschaltbar |
+| **Chef kommt!** | Roter Knopf: sofort eine Tabelle statt des Spiels, das Spiel steht still; zurück mit „Zurück“ oder Esc |
 
 ---
 
